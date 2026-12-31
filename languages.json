@@ -1,0 +1,542 @@
+[
+  {
+    "lang": "fa",
+    "text": "دوستت دارم",
+    "font": "NaskhArabic",
+    "dir": "rtl"
+  },
+  {
+    "lang": "en",
+    "text": "I love you",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "fr",
+    "text": "Je t’aime",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "tr",
+    "text": "Seni seviyorum",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ja",
+    "text": "愛してる",
+    "font": "SerifCJKJP",
+    "dir": "ltr"
+  },
+  {
+    "lang": "es",
+    "text": "Te amo",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ar",
+    "text": "أحبكِ",
+    "font": "NaskhArabic",
+    "dir": "rtl"
+  },
+  {
+    "lang": "it",
+    "text": "Ti amo",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ko",
+    "text": "사랑해",
+    "font": "SansCJKKR",
+    "dir": "ltr"
+  },
+  {
+    "lang": "de",
+    "text": "Ich liebe dich",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "zh",
+    "text": "我爱你",
+    "font": "SerifCJKSC",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ru",
+    "text": "Я тебя люблю",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "hi",
+    "text": "मैं तुमसे प्यार करता हूँ",
+    "font": "SansDevanagari",
+    "dir": "ltr"
+  },
+  {
+    "lang": "pt",
+    "text": "Eu te amo",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "el",
+    "text": "Σ’ αγαπώ",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "nl",
+    "text": "Ik hou van je",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "sv",
+    "text": "Jag älskar dig",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "he",
+    "text": "אני אוהב אותך",
+    "font": "SansHebrew",
+    "dir": "rtl"
+  },
+  {
+    "lang": "bn",
+    "text": "আমি তোমাকে ভালোবাসি",
+    "font": "SansBengali",
+    "dir": "ltr"
+  },
+  {
+    "lang": "pl",
+    "text": "Kocham cię",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "fi",
+    "text": "Rakastan sinua",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "hy",
+    "text": "Ես քեզ սիրում եմ",
+    "font": "SansArmenian",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ka",
+    "text": "მიყვარხარ",
+    "font": "SansGeorgian",
+    "dir": "ltr"
+  },
+  {
+    "lang": "az",
+    "text": "Mən səni sevirəm",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "da",
+    "text": "Jeg elsker dig",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "no",
+    "text": "Jeg elsker deg",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "is",
+    "text": "Ég elska þig",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "fo",
+    "text": "Eg elski teg",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "et",
+    "text": "Ma armastan sind",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "lv",
+    "text": "Es tevi mīlu",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "lt",
+    "text": "Aš tave myliu",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "hu",
+    "text": "Szeretlek",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "cs",
+    "text": "Miluji tě",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "sk",
+    "text": "Ľúbim ťa",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "sl",
+    "text": "Ljubim te",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "hr",
+    "text": "Volim te",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "bg",
+    "text": "Обичам те",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "mk",
+    "text": "Те сакам",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ro",
+    "text": "Te iubesc",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "sq",
+    "text": "Të dua",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "uk",
+    "text": "Я тебе кохаю",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "be",
+    "text": "Я цябе кахаю",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "cy",
+    "text": "Dw i’n dy garu di",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ga",
+    "text": "Tá grá agam duit",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "gd",
+    "text": "Tha gaol agam ort",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "br",
+    "text": "Me az kar",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "eu",
+    "text": "Maite zaitut",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ca",
+    "text": "T’estimo",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "gl",
+    "text": "Quérote",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "mt",
+    "text": "Inħobbok",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "lb",
+    "text": "Ech hunn dech gär",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "fy",
+    "text": "Ik hâld fan dy",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "af",
+    "text": "Ek is lief vir jou",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "la",
+    "text": "Te diligo",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "eo",
+    "text": "Mi amas vin",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "id",
+    "text": "Aku cinta kamu",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ms",
+    "text": "Saya cintakan awak",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "vi",
+    "text": "Anh yêu em",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "th",
+    "text": "ผมรักคุณ",
+    "font": "SansThai",
+    "dir": "ltr"
+  },
+  {
+    "lang": "tl",
+    "text": "Mahal kita",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ceb",
+    "text": "Gihigugma tika",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "jv",
+    "text": "Aku tresna karo kowe",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "su",
+    "text": "Abdi bogoh ka anjeun",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ta",
+    "text": "நான் உன்னை காதலிக்கிறேன்",
+    "font": "SansTamil",
+    "dir": "ltr"
+  },
+  {
+    "lang": "te",
+    "text": "నేను నిన్ను ప్రేమిస్తున్నాను",
+    "font": "SansTelugu",
+    "dir": "ltr"
+  },
+  {
+    "lang": "kn",
+    "text": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ",
+    "font": "SansKannada",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ml",
+    "text": "ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു",
+    "font": "SansMalayalam",
+    "dir": "ltr"
+  },
+  {
+    "lang": "gu",
+    "text": "હું તને પ્રેમ કરું છું",
+    "font": "SansGujarati",
+    "dir": "ltr"
+  },
+  {
+    "lang": "mr",
+    "text": "माझं तुझ्यावर प्रेम आहे",
+    "font": "SansDevanagari",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ne",
+    "text": "म तिमीलाई माया गर्छु",
+    "font": "SansDevanagari",
+    "dir": "ltr"
+  },
+  {
+    "lang": "pa",
+    "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ",
+    "font": "SansGurmukhi",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ur",
+    "text": "میں تم سے محبت کرتا ہوں",
+    "font": "NaskhArabic",
+    "dir": "rtl"
+  },
+  {
+    "lang": "uz",
+    "text": "Men seni sevaman",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "kk",
+    "text": "Мен сені сүйемін",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ky",
+    "text": "Мен сени сүйөм",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "mn",
+    "text": "Би чамд хайртай",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "tg",
+    "text": "Ман туро дӯст медорам",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "sw",
+    "text": "Nakupenda",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "zu",
+    "text": "Ngiyakuthanda",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "xh",
+    "text": "Ndiyakuthanda",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "yo",
+    "text": "Mo nífẹ̀ẹ́ rẹ",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ig",
+    "text": "A hụrụ m gị n’anya",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ha",
+    "text": "Ina son ki",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "so",
+    "text": "Waan ku jeclahay",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "mg",
+    "text": "Tiako ianao",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "mi",
+    "text": "Kei te aroha au ki a koe",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "sm",
+    "text": "Ou te alofa ia te oe",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "haw",
+    "text": "Aloha au iā ʻoe",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ht",
+    "text": "Mwen renmen ou",
+    "font": "Serif",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ku",
+    "text": "Ez ji te hez dikim",
+    "font": "Serif",
+    "dir": "ltr"
+  }
+]
